@@ -3,6 +3,7 @@
     "name": "GitLab Notifier",
     "description": "Shows in the DankBar the status of a GitLab scope (issues, MRs and incidents assigned to you).",
     "version": "1.4.1",
+    "requires_dms": ">=2.0.0",
     "author": "Lucas Mariani",
     "type": "widget",
     "capabilities": [
