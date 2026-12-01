@@ -7,6 +7,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "./translations.js" as L
 
 PluginComponent {
@@ -416,7 +417,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankSVGIcon {
+            DSVGIcon {
                 source: Qt.resolvedUrl("gitlab.svg")
                 size: Theme.iconSize - 7
                 anchors.verticalCenter: parent.verticalCenter
@@ -446,7 +447,7 @@ PluginComponent {
                 anchors.centerIn: parent
                 spacing: 2
 
-                DankSVGIcon {
+                DSVGIcon {
                     source: Qt.resolvedUrl("gitlab.svg")
                     size: root.iconSize
                     anchors.horizontalCenter: parent.horizontalCenter
@@ -505,7 +506,7 @@ PluginComponent {
                     anchors.fill: parent
                     spacing: Theme.spacingXS
 
-                    DankIcon {
+                    DIcon {
                         name: card.iconName
                         size: 14
                         color: headerMa.containsMouse ? card.accentColor : Theme.surfaceText
@@ -533,7 +534,7 @@ PluginComponent {
                         visible: !card.unsupported && card.items.length > 0
                     }
 
-                    DankIcon {
+                    DIcon {
                         name: "open_in_new"
                         size: 14
                         color: headerMa.containsMouse ? card.accentColor : Theme.surfaceVariantText
@@ -567,7 +568,7 @@ PluginComponent {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: "info"
                         size: 18
                         color: Theme.surfaceVariantText
@@ -598,7 +599,7 @@ PluginComponent {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: "check_circle"
                         size: 18
                         color: Theme.surfaceVariantText
@@ -629,7 +630,7 @@ PluginComponent {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
 
-                    DankSpinner {
+                    DSpinner {
                         size: 18
                         color: card.accentColor
                         Layout.alignment: Qt.AlignVCenter
@@ -733,7 +734,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankRipple {
+                                DRipple {
                                     id: rowRipple
                                     anchors.fill: parent
                                     cornerRadius: rowBg.topRAnim
@@ -749,7 +750,7 @@ PluginComponent {
                                     anchors.rightMargin: Theme.spacingM
                                     spacing: Theme.spacingM
 
-                                    DankIcon {
+                                    DIcon {
                                         name: card.iconName
                                         size: 18
                                         color: card.accentColor
@@ -783,7 +784,7 @@ PluginComponent {
                                         }
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "open_in_new"
                                         size: 16
                                         color: Theme.surfaceVariantText
@@ -857,14 +858,14 @@ PluginComponent {
                                     onClicked: root.openUrl(root.profileWebUrl())
                                 }
 
-                                DankCircularImage {
+                                DCircularImage {
                                     anchors.fill: parent
                                     imageSource: root.avatarUrl
                                     fallbackIcon: ""
                                     border.width: profileArea.containsMouse ? 2 : 0
                                     border.color: Theme.primary
 
-                                    DankSVGIcon {
+                                    DSVGIcon {
                                         source: Qt.resolvedUrl("gitlab.svg")
                                         size: 22
                                         anchors.centerIn: parent
@@ -873,7 +874,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankRipple {
+                                DRipple {
                                     id: profileRipple
                                     rippleColor: Theme.primary
                                     cornerRadius: 21
@@ -920,16 +921,16 @@ PluginComponent {
                             Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankRipple { id: refreshRipple; anchors.fill: parent; cornerRadius: Theme.cornerRadius; rippleColor: Theme.primary }
+                            DRipple { id: refreshRipple; anchors.fill: parent; cornerRadius: Theme.cornerRadius; rippleColor: Theme.primary }
 
-                            DankSpinner {
+                            DSpinner {
                                 size: 20
                                 color: Theme.primary
                                 anchors.centerIn: parent
                                 visible: root.loading
                             }
 
-                            DankIcon {
+                            DIcon {
                                 name: "refresh"
                                 size: 20
                                 color: Theme.primary
@@ -1035,7 +1036,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingXS
 
-                        DankIcon { name: "info"; size: 16; color: Theme.primary }
+                        DIcon { name: "info"; size: 16; color: Theme.primary }
 
                         StyledText {
                             text: root.toastText

@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "./translations.js" as L
 
 PluginSettings {
@@ -24,7 +25,7 @@ PluginSettings {
         width: parent.width
         spacing: Theme.spacingM
 
-        DankIcon {
+        DIcon {
             name: iconName
             size: 22
             color: Theme.primary
